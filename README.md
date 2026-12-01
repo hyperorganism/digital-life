@@ -48,7 +48,7 @@ What can computational worlds reveal about reproduction, adaptation, ecology and
 ## Related topics
 
 - [Hyperorganism](https://hyperorganism.github.io/)
-- [Minimal-cell evolution](https://hyperorganism.github.io/synthetic-life/#minimal-cells-and-engineered-living-constructs) - Adaptation in a wet system provides a comparison without establishing open-endedness.
+- [Minimal cells and whole-cell models](https://hyperorganism.github.io/synthetic-life/#minimal-cells-and-engineered-living-constructs) - Laboratory adaptation and biochemical simulations provide tests against living cells; neither establishes open-ended evolution.
 - [Evolutionary individuality](https://hyperorganism.github.io/collective-life/#evolutionary-individuality) - Changes in reproductive units are distinct from novelty within a fixed representation.
 - [Growing neural cellular automata](https://hyperorganism.github.io/morphogenesis/#growth-and-repair) - Learned growth and repair do not by themselves demonstrate heritable evolution.
 - [Interactive evolution in art](https://hyperorganism.github.io/systems-aesthetics/#evolution-and-artificial-ecologies) - Human selection is an explicit part of these systems.
